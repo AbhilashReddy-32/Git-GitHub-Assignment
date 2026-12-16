@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-some text
-=======
-some other text
->>>>>>> parent of 13c07bc
+Hello, I am s079
