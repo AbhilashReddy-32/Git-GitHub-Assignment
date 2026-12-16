@@ -1,2 +1,2 @@
-Nmae: mammar-ai
+Name: mammar-ai
 Roll No: 049
