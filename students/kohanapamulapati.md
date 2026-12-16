@@ -1,2 +1,2 @@
-Name : kohanapamulapati 
-Roll No : 009
+Name: kohanapamulapati
+Roll No: 009
